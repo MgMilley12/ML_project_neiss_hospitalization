@@ -94,7 +94,7 @@ SHAP и LIME объясняют поведение модели, но не ус�
 
 2. Для воспроизведения итогового результата откройте:
 
-   `notebooks/03_interpretation_and_holdout.ipynb`
+   `notebooks/NEISS_Этап_4.ipynb`
 
 3. Выполните ячейки последовательно в новом runtime.
 
