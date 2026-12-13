@@ -32,6 +32,21 @@ MANIFEST
 *.manifest
 *.spec
 
+# NEISS data and temporary files
+*.parquet
+*.part
+*.zip
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+
+data/raw/
+data/processed/
+
+# Local secrets
+.env
+*.token
+
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
